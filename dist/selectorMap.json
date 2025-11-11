@@ -1,0 +1,8 @@
+{
+  "demo": {
+    "Statements": "button[data-testid=statements]",
+    "Transfers": "button[data-testid=transfers]",
+    "Amount": "input[name=amount]",
+    "DateFilter": "select[name=dateRange]"
+  }
+}
